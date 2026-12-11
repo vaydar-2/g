@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CE 375 Operating Systems Quiz – Chapters 1 &amp; 2</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <header><h1>Operating Systems Quiz</h1><p>CE 375 · Chapter 1 Introduction · Chapter 2 Processes &amp; Threads</p></header>
+
+  <section id="start" class="card">
+    <h2>Set up your quiz</h2>
+    <div class="row" id="chapters">
+      <label class="chip"><input type="radio" name="ch" value="1"> Chapter 1</label>
+      <label class="chip"><input type="radio" name="ch" value="2"> Chapter 2</label>
+      <label class="chip"><input type="radio" name="ch" value="0" checked> Both</label>
+    </div>
+    <div class="row">
+      <label>Questions:
+        <select id="count"><option value="10">10</option><option value="25">25</option><option value="0" selected>All</option></select>
+      </label>
+      <label><input type="checkbox" id="shuffleQ" checked> Shuffle questions</label>
+    </div>
+    <p id="pool" class="muted"></p>
+    <button id="go" class="primary">Start quiz</button>
+  </section>
+
+  <section id="quiz" class="card hidden">
+    <div class="top"><span id="sec"></span><span id="score"></span></div>
+    <div class="bar"><div id="fill"></div></div>
+    <h2 id="q"></h2>
+    <div id="opts"></div>
+    <div id="fb" class="hidden"></div>
+    <button id="next" class="primary hidden">Next</button>
+    <p class="muted small">Tip: press 1–4 to answer, Enter for next.</p>
+  </section>
+
+  <section id="result" class="card hidden">
+    <h2>Results</h2>
+    <div id="big"></div>
+    <div id="break"></div>
+    <div class="row">
+      <button id="retryWrong" class="primary">Retry missed</button>
+      <button id="again">New quiz</button>
+    </div>
+    <h3>Review</h3>
+    <div id="review"></div>
+  </section>
+</main>
+<script src="questions.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
